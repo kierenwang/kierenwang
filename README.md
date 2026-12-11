@@ -1,10 +1,3 @@
-- 👋 Hi, I’m @kierenwang
-- 👀 I’m interested in Computer Science, and laser surface treatment.
-- 🌱 I’m currently learning python
-- 💞️ I’m looking to collaborate on ...
-- 📫 How to reach me ...
+I develop laser processes for surface microstructuring and build optical setups to test them. I’ve integrated a CARBIDE femtosecond laser with a motion stage, aligned the beam path, and used CCD imaging and Python to check beam profiles. My research at TU Dresden looks at what optical signals recorded during laser processing can tell us about the finished surface.
 
-<!---
-kierenwang/kierenwang is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+[Research and publications on ORCID](https://orcid.org/0009-0007-3750-1588)
